@@ -1,5 +1,15 @@
 
 
+The token will expire on the selected date
+
+Select scopes
+
+    Scopes define the access for personal tokens. Read more about OAuth scopes.
+
+        repo
+        Full control of private repositories
+
+
 <!--
 **milenamaria11/milenamaria11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
